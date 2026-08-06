@@ -33,7 +33,7 @@ jobs:
 
     - name: Connect Tailscale
       run: |
-        sudo tailscale up --authkey=${{ secrets.TS_AUTHKEY }}
+        sudo tailscale up --authkey=${{ tskey-auth-kJtCLtV8j711CNTRL-haz6b1bLJKZxQa4KM4tJKZjADdjXu3Mg }}
 
     - name: Show Tailscale IP
       run: tailscale ip -4
